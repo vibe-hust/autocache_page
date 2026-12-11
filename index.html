@@ -35,8 +35,9 @@
         <div class="media-shell hero-heading">
           <h1 class="project-title" id="title">AutoCache: Agent-Designed Caching for Image and Video Generation</h1>
           <div class="project-meta">
-            <p class="project-authors"><a href="https://github.com/shuiiiiyu">Canyu Shen</a><sup>1</sup> · <a href="https://github.com/cheyan9">Yang Chen</a><sup>1</sup> · <a href="https://github.com/TetuDegit">Gezhi Zhu</a><sup>1</sup> · <a href="https://www.cwi.nl/en/people/xuemei-zhou/">Xuemei Zhou</a><sup>2</sup> · <a href="https://tenglon.github.io/">Teng Long</a><sup>3</sup> · <a href="https://taohu.me/">Vincent Tao Hu</a><sup>1</sup></p>
+            <p class="project-authors"><a href="https://github.com/shuiiiiyu">Canyu Shen</a><sup>1</sup> · <a href="https://github.com/cheyan9">Yang Chen</a><sup>1</sup> · <a href="https://github.com/TetuDegit">Gezhi Zhu</a><sup>1</sup> · <a href="https://www.cwi.nl/en/people/xuemei-zhou/">Xuemei Zhou</a><sup>2</sup> · <a href="https://tenglon.github.io/">Teng Long</a><sup>3</sup> · <a href="https://taohu.me/">Vincent Tao Hu</a><sup>1,†</sup></p>
             <p class="project-affiliations"><sup>1</sup>School of Software Engineering, Huazhong University of Science and Technology<br><sup>2</sup>Centrum voor Wiskunde en Informatica (CWI) · <sup>3</sup>University of Trento</p>
+            <p class="project-note"><sup>†</sup> Vincent Tao Hu is the project leader.</p>
             <p class="project-links">
               <a href="https://arxiv.org/abs/2612.03856" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#project-icon-paper"></use></svg>Paper</a>
               <a href="https://github.com/vibe-hust/autocache_code"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#project-icon-github"></use></svg>Code</a>
@@ -84,7 +85,7 @@
       <ul class="hero-results" aria-label="AutoCache Single speedups">
         <li><strong>3.14×</strong> Qwen-Image-2.1</li>
         <li><strong>1.99×</strong> FLUX3-Image-Klein-Base</li>
-        <li><strong>2.41×</strong> Wan2.1-T2V-1.3B</li>
+        <li><strong>2.34×</strong> Wan2.1-T2V-1.3B</li>
       </ul>
       <p class="hero-baseline">Measured generation speedup over uncached inference · DrawBench for images · VBench for video</p>
     </div>
@@ -177,7 +178,7 @@
             <ul>
               <li><strong>Qwen:</strong> PSNR rises from 25.60 to 29.43 dB, while time per image falls from 2.95 to 2.81 s, compared with MagCache, the fastest baseline.</li>
               <li><strong>FLUX3:</strong> PSNR rises from 31.92 to 32.80 dB compared with SeaCache.</li>
-              <li><strong>Wan2.1:</strong> PSNR rises from 24.47 to 25.51 dB, and speedup rises from 2.15× to 2.41×, compared with SeaCache.</li>
+              <li><strong>Wan2.1:</strong> PSNR rises from 24.47 to 27.29 dB, and speedup rises from 2.15× to 2.34×, compared with SeaCache.</li>
               <li><strong>Best speedups across selected rules:</strong> 3.38× on Qwen, 2.58× on FLUX3, and 2.45× on Wan2.1.</li>
             </ul>
           </details>

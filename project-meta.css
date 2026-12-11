@@ -5,3 +5,5 @@
 .project-meta a { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .project-meta a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .project-meta sup { font-size: .7em; vertical-align: super; }
+
+.project-meta .project-note { margin: .35rem 0 0; font-size: .875rem; line-height: 1.6; }
