@@ -1,6 +1,6 @@
 # AutoCache project website
 
-[Live website](https://vibe-hust.github.io/autocache_page/) · [Research code](https://github.com/vibe-hust/autocache_code)
+[Project page and code](https://hulab.page/autocache_page/)
 
 This repository hosts the complete public AutoCache project page, including its
 images, videos, scripts, stylesheets, and any accompanying documents.
@@ -19,4 +19,3 @@ The previous URL, https://vibe-hust.github.io/autocache/, redirects to this site
 ## Source
 
 Migrated from the already-public [AutoCache website folder](https://github.com/vibe-hust/vibe-hust.github.io/tree/6646b9dfbe049ca94fc976b397153726c1306ec1/autocache).
-Research code remains in [`vibe-hust/autocache_code`](https://github.com/vibe-hust/autocache_code).
